@@ -1,0 +1,250 @@
+/* reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: #eef6f3;
+    color: #1d3b35;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* cabeçalho */
+header {
+    background: #1e6052;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem 1.5rem;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* container principal */
+.container {
+    max-width: 950px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    flex: 1;
+    width: 100%;
+}
+
+/* ---- ÁREA DE TEXTO PURO ---- */
+.texto-ods {
+    background: white;
+    padding: 2rem 2rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 60, 50, 0.1);
+    margin-bottom: 2.5rem;
+}
+
+.texto-ods h2 {
+    font-size: 1.9rem;
+    color: #166653;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    border-left: 6px solid #2b8c74;
+    padding-left: 1rem;
+}
+
+.lista-simples {
+    list-style: none;
+}
+
+.lista-simples li {
+    font-size: 1.2rem;
+    padding: 0.8rem 0 0.8rem 1rem;
+    border-bottom: 1px solid #d0ebe2;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.lista-simples li:last-child {
+    border-bottom: none;
+}
+
+.lista-simples li strong {
+    font-weight: 600;
+    color: #105e4b;
+    min-width: 110px;
+}
+
+.lista-simples li span {
+    color: #2d5a4c;
+}
+
+/* calculadora IMC */
+.calc-wrapper {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(20, 80, 70, 0.15);
+}
+
+.calc-wrapper h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #1e5e4b;
+    margin-bottom: 0.25rem;
+}
+
+.subtitulo {
+    color: #3b6b5d;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.flex-calc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.inputs {
+    flex: 1 1 260px;
+    background: #f3faf7;
+    padding: 1.8rem;
+    border-radius: 12px;
+}
+
+.campo {
+    margin-bottom: 1.5rem;
+}
+
+.campo label {
+    font-weight: 500;
+    color: #0d4f40;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.campo input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 2px solid #bee1d6;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    outline: none;
+}
+
+.campo input:focus {
+    border-color: #1f8a70;
+}
+
+button {
+    background: #1f8a70;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: background 0.2s;
+    box-shadow: 0 3px 0 #12664f;
+}
+
+button:hover {
+    background: #167561;
+}
+
+.resultado {
+    flex: 1 1 260px;
+    background: #f3faf7;
+    border-radius: 16px;
+    padding: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.imc-numero {
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: #12664f;
+    line-height: 1.2;
+}
+
+.classif {
+    font-size: 2rem;
+    font-weight: 500;
+    margin: 0.25rem 0 0.75rem;
+}
+
+.msg {
+    background: white;
+    padding: 0.6rem 1rem;
+    border-radius: 40px;
+    font-size: 1rem;
+    color: #2a5e4d;
+}
+
+.tabela-pequena {
+    margin-top: 2rem;
+    border-top: 2px dashed #b2d9ce;
+    padding-top: 1.5rem;
+}
+
+.tabela-pequena h3 {
+    font-weight: 500;
+    color: #166e56;
+    margin-bottom: 0.8rem;
+}
+
+.tabela-pequena table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f2fcf8;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tabela-pequena td {
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid #c1e0d6;
+}
+
+.tabela-pequena tr:last-child td {
+    border-bottom: none;
+}
+
+/* rodapé */
+footer {
+    background: #1a5446;
+    color: #d7f0e6;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* responsividade */
+@media (max-width: 600px) {
+    .lista-simples li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.2rem;
+    }
+    
+    .flex-calc {
+        flex-direction: column;
+    }
+}

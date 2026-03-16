@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODS 3 · saúde · calculadora IMC</title>
+    
+    <!-- Fonte simples -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ODS 3: Saúde e Bem-Estar</h1>
+        <p>A ODS 3 faz parte dos Objetivos de Desenvolvimento Sustentável da ONU. Ela quer garantir que todas as pessoas tenham uma vida saudável e se sintam bem, em qualquer idade. Para isso, é preciso melhorar o acesso à saúde, incentivar hábitos saudáveis e prevenir doenças.</p>
+    </header>
+
+    <main class="container">
+        <!-- PRIMEIRA PARTE APENAS TEXTO (sem cards) -->
+        <div class="texto-ods">
+            <h2>Como alcançar a saúde idealizada pela ODS 3?</h2>
+            <ul class="lista-simples">
+                <li><strong>Alimentação:</strong> <span>Comer bem previne doenças e fortalece o corpo</span></li>
+                <li><strong>Exercícios:</strong> <span>30 minutos por dia já fazem diferença</span></li>
+                <li><strong>Saúde Mental:</strong> <span>Cuide da mente tanto quanto do corpo</span></li>
+                <li><strong>Prevenção:</strong> <span>Consultas regulares e vacinação</span></li>
+            </ul>
+        </div>
+
+        <!-- CALCULADORA IMC -->
+        <div class="calc-wrapper">
+            <h2>Calculadora de IMC</h2>
+            <div class="subtitulo">Descubra seu índice de massa corporal</div>
+
+            <div class="flex-calc">
+                <!-- área de entrada -->
+                <div class="inputs">
+                    <div class="campo">
+                        <label>Altura (metros) — ex: 1,75</label>
+                        <input type="number" id="altura" step="0.01" placeholder="1,70" value="1.70">
+                    </div>
+                    <div class="campo">
+                        <label>Peso (kg) — ex: 68,5</label>
+                        <input type="number" id="peso" step="0.1" placeholder="70,0" value="68">
+                    </div>
+                    <button id="calcularBtn">Calcular IMC</button>
+                </div>
+
+                <!-- resultado dinâmico -->
+                <div class="resultado" id="resultado">
+                    <div class="imc-numero" id="imcValor">21,2</div>
+                    <div class="classif" id="classificacao">Peso normal</div>
+                    <div class="msg" id="mensagem">✅ Continue assim</div>
+                </div>
+            </div>
+
+            <!-- tabela de referência -->
+            <div class="tabela-pequena">
+                <h3>TABELA:</h3>
+                <table>
+                    <tr><td>Menos de 18,5</td><td>Abaixo do peso</td></tr>
+                    <tr><td>18,5 – 24,9</td><td>Peso normal</td></tr>
+                    <tr><td>25,0 – 29,9</td><td>Sobrepeso</td></tr>
+                    <tr><td>30,0 ou mais</td><td>Obesidade</td></tr>
+                </table>
+            </div>
+        </div>
+    </main>
+
+
+
+    <!-- JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
